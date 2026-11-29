@@ -1,6 +1,6 @@
 cask "voicekey" do
-  version "2.6.0"
-  sha256 "f52dd660458f8dd7b776ec851ac37c55a17d7f1da8dfc52d469e23cabea83a7c"
+  version "2.7.0"
+  sha256 "fa2316b9e6363f50c9c4e8fc66ac72796704bc5b65a81768ff644a18dcd168e6"
 
   url "https://github.com/Tomato-1101/voicekey/releases/download/v#{version}/voicekey-#{version}.zip"
   name "voicekey"
